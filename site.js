@@ -60,7 +60,7 @@ function render(id){
   film.poster=id+'.jpg';
   film.src=byId('clip').href=id+'.mp4';
   film.setAttribute('aria-label',t[8]);
-  byId('privacy').href='https://barisozcelik.dev/supervole/privacy/#'+id;
+  helpLinks(id);
   byId('clubshot').src='club-'+id+'.jpg';
   byId('clubshot').alt=t[3];
   byId('reaction').textContent=t[30];

@@ -95,3 +95,21 @@ h1{font-size:clamp(76px,17vw,118px);margin:15px auto 24px}h1 br{display:none}#la
 }
 @media(max-width:500px){h1{font-size:14vw}.logo{font-size:21px}.wrap{width:90%}.lang{font-size:12px;gap:4px}.cta{max-width:99%}.top{gap:4px}}
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}#ticker{animation:none}*{transition:none!important}}
+
+#links{display:flex;gap:10px 22px;flex-wrap:wrap;align-items:center}
+#links a{padding-block:10px}
+#links a[aria-current],.help main a,#links a:hover{color:var(--aqua)}
+footer{flex-wrap:wrap}
+.help main{max-width:760px;margin:54px auto 70px;font-size:17px;overflow-wrap:anywhere}
+.help h1{width:auto;font-size:clamp(42px,8vw,82px);transform:none;line-height:1.1;-webkit-text-stroke:0}
+.help h2{font:800 1.3em/1.35 system-ui;text-transform:none;color:var(--gold);margin:34px 0 16px}
+.help p{font-weight:450;line-height:1.65;margin:22px 0}
+.help details{border-bottom:1px solid #51487b}
+.help summary{padding:18px 0;cursor:pointer;font-weight:750}
+.help summary::marker{color:var(--aqua)}
+.help details p{margin-top:0}
+.help main a{text-decoration:underline;text-underline-offset:4px}
+.help .downloads{margin-top:36px}
+.help .downloads a{text-decoration:none}
+.help .top{justify-content:space-between}
+.help #links{font-size:16px}
