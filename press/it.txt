@@ -1,0 +1,40 @@
+What a Strike! · Stampa
+
+Un drago in area. Un club tutto tuo.
+
+https://whatastrike.com/?lang=it
+
+Presto su iPhone e iPad
+
+Partite offline con le nazionali gratis. Il mio club richiede un abbonamento mensile Pro. Carte a parte.
+
+English · Türkçe · Español · Português (Brasil) · Français · Deutsch · Italiano · 日本語 · 한국어 · العربية
+
+In una frase
+Rovesciate, difensori in volo e un club da costruire dalla decima divisione. È il calcio arcade di What a Strike!
+
+In breve
+Il portiere respinge. La punta si prepara alla rovesciata. Il difensore deve ancora atterrare. What a Strike! arriva su iPhone e iPad con otto nazionali gratuite per giocare offline e un club da far crescere con l’abbonamento mensile Pro.
+
+Articolo
+Il mister ha chiesto di creare spazio. Il centrocampista ha chiamato un drago. Ora di spazio ce n’è fin troppo. In What a Strike! ogni respinta può diventare una rovesciata da copertina. Scegli una delle otto nazionali e gioca gratis la Coppa del Mondo anche senza connessione.
+
+Con l’abbonamento mensile Pro, nella modalità «Il mio club» si parte dalla decima divisione. Ingaggi un bomber o rinforzi la difesa? Prova sei piani tattici, guadagna oro in campionato e scegli tra 60 carte abilità per dare un’identità alla squadra. La formazione la decidi tu. A marcare il drago ci pensano gli altri.
+
+Dallo spogliatoio
+
+Con What a Strike!, Barış Özçelik ha unito due soddisfazioni. Segnare in rovesciata e centrare la promozione con un gol della punta che hai scelto tu.
+
+120 passi al secondo. Il motore in Swift calcola il contatto con la palla. SpriteKit porta il caos in campo.
+
+I giocatori ricordano chi ha rubato loro palla. A pari distanza una rivalità può decidere chi va in pressing.
+
+15 secondi, un gol di scarto. Senti il ritmo in più nella nostra musica?
+
+Immagini di una versione pre-lancio con interfaccia di gioco. Per informazioni editoriali contatta Barış Özçelik. · HUD EN
+
+Stampa e richieste TestFlight
+
+press@whatastrike.com
+
+© Barış Özçelik

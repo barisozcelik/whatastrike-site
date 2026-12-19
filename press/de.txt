@@ -1,0 +1,40 @@
+What a Strike! · Presse
+
+Ein Drache im Strafraum. Dein Verein am Ball.
+
+https://whatastrike.com/?lang=de
+
+Bald für iPhone und iPad
+
+Offline-Partien mit Nationalteams sind gratis. Mein Verein erfordert ein monatliches Pro-Abo. Karten separat erhältlich.
+
+English · Türkçe · Español · Português (Brasil) · Français · Deutsch · Italiano · 日本語 · 한국어 · العربية
+
+Ein Satz
+Fallrückzieher, fliegende Verteidiger und ein eigener Verein ab Liga zehn. What a Strike! bringt Arcade-Fußball auf iPhone und iPad.
+
+Kurzfassung
+Der Torwart wehrt ab. Der Stürmer setzt zum Fallrückzieher an. Der Innenverteidiger ist noch im Landeanflug. In What a Strike! spielst du mit acht Nationalteams kostenlos offline. Mit dem monatlichen Pro-Abo baust du deinen eigenen Verein auf.
+
+Artikel
+Der Trainer wollte mehr Raum im Mittelfeld. Der Spielmacher hat einen Drachen mitgebracht. Platz ist jetzt genug. Bei What a Strike! kann jeder Abpraller der Anfang eines spektakulären Fallrückziehers sein. Such dir eines von acht Nationalteams aus und spiel die WM kostenlos und offline.
+
+Mit dem monatlichen Pro-Abo geht es in Mein Verein in der zehnten Liga los. Holst du einen Torjäger oder doch Verstärkung für die Abwehr? Teste sechs taktische Pläne und investiere das Gold aus Ligaspielen in eine Auswahl von 60 Fähigkeitskarten. Die Aufstellung bestimmst du. Wer den Drachen deckt, ist Sache des Gegners.
+
+Aus der Kabine
+
+Barış Özçelik verbindet in What a Strike! zwei Glücksmomente. Einen unmöglichen Fallrückzieher verwandeln und mit einem Tor des eigenen Neuzugangs aufsteigen.
+
+120 Schritte pro Sekunde. Unsere Swift-Engine berechnet den Ballkontakt. SpriteKit zeigt das Chaos auf dem Platz.
+
+Spieler merken sich, wer ihnen den Ball abnimmt. Bei ähnlicher Entfernung kann eine Rivalität entscheiden, wer presst.
+
+Noch 15 Sekunden, ein Tor Unterschied. Hörst du den zusätzlichen Beat in unserer Musik?
+
+Aufnahmen aus einer Vorabversion mit Spieloberfläche. Redaktionelle Anfragen an Barış Özçelik. · HUD EN
+
+Presse und TestFlight-Anfragen
+
+press@whatastrike.com
+
+© Barış Özçelik

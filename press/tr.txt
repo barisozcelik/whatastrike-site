@@ -1,0 +1,42 @@
+Süper Vole · Basın kiti
+
+Sahada ejderha var. Kulüp sana emanet.
+
+https://whatastrike.com/?lang=tr
+
+Yakında iPhone ve iPad’de
+
+Çevrimdışı milli maçlar ücretsiz. Kulübüm aylık Pro üyeliği gerektirir. Yetenek kartları ayrıca edinilir.
+
+English · Türkçe · Español · Português (Brasil) · Français · Deutsch · Italiano · 日本語 · 한국어 · العربية
+
+Tek cümle
+Süper Vole’de röveşatalar havada uçuşuyor, bazen defans da. Sekiz milli takımla sahaya çık ya da Kulübüm’de sıfırdan kendi takımını kur.
+
+Kısa
+Bir ejderha savunmayı dağıttı. Kaleci topu çeldi. Dönen top tam röveşatalık. Süper Vole, iPhone ve iPad’e hızlı, muzip bir arcade futbol oyunu getiriyor. Sekiz milli takımla ücretsiz ve çevrimdışı oyna. Aylık Pro üyeliğiyle Kulübüm’e geç, transferlerini yap ve takımını 10. ligden yukarı taşı.
+
+Haber
+Teknik direktör kenardan “Sakin oynayın!” diye bağırıyor. Orta saha ejderhayla savunmanın arasına dalıyor. Forvet topu havalandırıp röveşataya kalkıyor. Tribün ayakta. Teknik direktör de.
+
+Süper Vole’de sekiz milli takımdan birini seçip hemen maça girebilir, Dünya Kupası’nı internet olmadan ücretsiz oynayabilirsin. Bir sonraki maçta bu kez kendi kurduğun takım sahaya çıksın istersen aylık Pro üyeliğiyle Kulübüm’e geç.
+
+İlk sezon 10. ligdesin. Transfer listesinde gözüne bir forvet kestirdin ama kaleye de takviye şart. Altı taktik plandan birini seç, lig maçlarında Altın kazan ve 60 yetenek kartı arasından kadrona uygun olanları al. Her maçtan sonra yeni bir karar var. Şu orta sahaya bir ejderha daha mı alsak?
+
+Soyunma odasından
+
+Barış Özçelik’in geliştirdiği Süper Vole iki keyfi aynı sahaya taşıyor. Biri o akıl almaz röveşatayı atmak. Diğeri, sezon başında kimsenin yüzüne bakmadığı forveti transfer edip onun golüyle üst lige çıkmak.
+
+Saniyede 120 adım. Swift ile yazdığımız motor ayağın topla buluştuğu anı hesaplıyor. O curcunayı sahaya SpriteKit taşıyor.
+
+Futbolcular topu kime kaptırdıklarını hatırlıyor. İki oyuncu da yakındaysa kimin prese çıkacağını bu küçük rekabet etkileyebiliyor.
+
+Son 15 saniye. Fark bir gol. Maç için bestelediğimiz müziğe eklenen ritmi duyuyor musun?
+
+Çıkış öncesi oyun içi çekimler. Oyun arayüzü korunmuştur. Yayınla ilgili sorular için Barış Özçelik’e ulaşabilirsin. · HUD TR
+
+Basın ve TestFlight talepleri
+
+press@whatastrike.com
+
+© Barış Özçelik

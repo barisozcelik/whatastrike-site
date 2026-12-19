@@ -1,0 +1,44 @@
+What a Strike! · Press kit
+
+A dragon in the box. A club of your own.
+
+https://whatastrike.com/?lang=en
+
+Coming to iPhone and iPad
+
+Offline national matches are free. My Club requires monthly Pro. Ability cards are acquired separately.
+
+English · Türkçe · Español · Português (Brasil) · Français · Deutsch · Italiano · 日本語 · 한국어 · العربية
+
+One line
+What a Strike! brings arcade football to iPhone and iPad with flying defenders, bicycle kicks and a club you build from the tenth division up.
+
+Short
+The keeper parries. Your striker lines up a bicycle kick. Their centre back is still looking for somewhere to land. What a Strike! pairs free offline arcade football across eight national teams with My Club, a career with monthly Pro. Build your own dream team from the tenth division up.
+
+Feature
+The coach asked for more space in midfield. Someone brought a dragon. There’s plenty of space now.
+
+What a Strike! is an arcade football game for iPhone and iPad where a loose ball is an invitation to try something ridiculous. Flick it up, time a bicycle kick or send defenders flying with Dragon Rush. Pick one of eight national teams and play the World Cup offline for free.
+
+Then take the touchline in My Club, available with a monthly Pro subscription. Start in the tenth division with a transfer decision to make. Sign a goalscorer or give your keeper some help? Try six tactical plans, earn Gold in league matches and choose from 60 ability cards to shape how your squad plays.
+
+When the referee finally blows the whistle, you take control on the pitch. The lineup is yours. Working out who should mark the dragon is someone else’s problem.
+
+Behind the game
+
+Barış Özçelik built What a Strike! around two pleasures. The first is landing a ridiculous bicycle kick. The second is watching a player you signed become the reason your club goes up.
+
+120 steps a second. Our Swift engine tracks the instant a boot meets the ball. SpriteKit puts the chaos on screen.
+
+Players remember who took the ball. In a close call, a little rivalry can decide who presses next.
+
+15 seconds left. One goal in it. Listen for an extra beat in the music we made for the match.
+
+Pre-release gameplay captures with the original interface. For editorial enquiries, contact Barış Özçelik. · HUD EN
+
+Press & TestFlight requests
+
+press@whatastrike.com
+
+© Barış Özçelik

@@ -1,0 +1,40 @@
+What a Strike! · Prensa
+
+Hay un dragón en el área. Y el club es tuyo.
+
+https://whatastrike.com/?lang=es
+
+Próximamente en iPhone y iPad
+
+Partidos de selecciones sin conexión gratis. Mi club requiere la suscripción mensual Pro. Las cartas se consiguen aparte.
+
+English · Türkçe · Español · Português (Brasil) · Français · Deutsch · Italiano · 日本語 · 한국어 · العربية
+
+En una frase
+Chilenas, defensas por los aires y un club que empieza en décima. Así se juega al fútbol en What a Strike!
+
+Breve
+El portero despeja. El delantero se prepara para la chilena. Un defensa sigue en el aire. What a Strike! lleva el fútbol arcade a iPhone y iPad con ocho selecciones gratis sin conexión y un club que puedes construir con la suscripción mensual Pro.
+
+Reportaje
+El entrenador pide jugar por las bandas. El centrocampista prefiere abrir un pasillo con un dragón. En What a Strike! hay tiempo para las dos cosas, a veces en la misma jugada. Elige una de ocho selecciones y juega el Mundial gratis, incluso sin conexión.
+
+Con la suscripción mensual Pro, Mi club te pone al mando desde décima división. ¿Fichas a un nueve o le das por fin una alegría al portero? Prueba seis planes tácticos, gana oro en la liga y elige entre 60 cartas de habilidad para darle un estilo propio a tu equipo. La pizarra del entrenador acaba de quedarse pequeña.
+
+Desde el vestuario
+
+Barış Özçelik reunió dos alegrías en What a Strike! Una es clavar una chilena imposible. La otra, subir de división con un gol de ese delantero que fichaste tú.
+
+120 pasos por segundo. Nuestro motor en Swift calcula el contacto con el balón. SpriteKit lleva el lío al campo.
+
+Recuerdan quién les robó el balón. Si hay dos cerca, una cuenta pendiente puede decidir quién presiona.
+
+Quedan 15 segundos y un gol de diferencia. Escucha el nuevo ritmo en nuestra música.
+
+Capturas previas al lanzamiento con la interfaz del juego. Para consultas editoriales, escribe a Barış Özçelik. · HUD EN
+
+Prensa y solicitudes de TestFlight
+
+press@whatastrike.com
+
+© Barış Özçelik

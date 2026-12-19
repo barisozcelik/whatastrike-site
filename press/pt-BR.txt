@@ -1,0 +1,40 @@
+What a Strike! · Imprensa
+
+Tem dragão na área. E o clube é seu.
+
+https://whatastrike.com/?lang=pt-BR
+
+Em breve no iPhone e no iPad
+
+Partidas offline com seleções grátis. Meu clube exige assinatura mensal Pro. Cartas à parte.
+
+English · Türkçe · Español · Português (Brasil) · Français · Deutsch · Italiano · 日本語 · 한국어 · العربية
+
+Em uma frase
+Bicicleta, zagueiro voando e um clube pra chamar de seu. What a Strike! é futebol arcade no iPhone e no iPad.
+
+Resumo
+O goleiro dá rebote. O atacante arma a bicicleta. O zagueiro ainda está procurando o chão. Em What a Strike!, jogue offline de graça com oito seleções ou monte seu próprio time a partir da décima divisão com o Pro mensal.
+
+Matéria
+O técnico pediu pra abrir espaço. O meia chamou um dragão. Pedido atendido. Em What a Strike!, uma dividida pode virar contra-ataque e uma bola espirrada pode render a bicicleta mais bonita da rodada. Escolha uma das oito seleções e dispute a Copa do Mundo de graça, mesmo sem internet.
+
+Com a assinatura mensal Pro, a história continua no Meu clube. Você começa na décima divisão. Contrata um goleador ou reforça a defesa? Teste seis planos táticos, ganhe ouro na liga e escolha entre 60 cartas de habilidade. Quando o time entrar em campo, a escalação é sua. E a responsabilidade pelo dragão também.
+
+Direto do vestiário
+
+Barış Özçelik juntou duas alegrias em What a Strike! Uma é acertar aquela bicicleta impossível. A outra é subir de divisão com um gol do atacante que você contratou.
+
+120 passos por segundo. Nosso motor em Swift calcula o toque na bola. SpriteKit põe a bagunça em campo.
+
+Eles lembram quem roubou a bola. Se dois estão perto, uma velha disputa pode decidir quem vai pressionar.
+
+Faltam 15 segundos. Um gol de diferença. Ouviu a batida extra na música que fizemos?
+
+Imagens de uma versão anterior ao lançamento, com a interface do jogo. Para dúvidas editoriais, fale com Barış Özçelik. · HUD EN
+
+Imprensa e pedidos de TestFlight
+
+press@whatastrike.com
+
+© Barış Özçelik
