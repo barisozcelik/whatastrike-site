@@ -33,7 +33,8 @@ const languages = {
       "Mirror",
       "Bicycle kick",
       "Regular goals still count.",
-      "One more match?"
+      "One more match?",
+      "Download on the App Store"
     ]
   },
   "tr": {
@@ -70,7 +71,8 @@ const languages = {
       "Ayna",
       "Röveşata",
       "Normal goller de sayılıyor.",
-      "Bir maç daha?"
+      "Bir maç daha?",
+      "App Store’dan indir"
     ]
   },
   "es": {
@@ -107,7 +109,8 @@ const languages = {
       "Espejo",
       "Chilena",
       "Los goles normales también valen.",
-      "¿Otra partida?"
+      "¿Otra partida?",
+      "Descárgalo en el App Store"
     ]
   },
   "pt-BR": {
@@ -144,7 +147,8 @@ const languages = {
       "Espelho",
       "Bicicleta",
       "Gol normal também vale.",
-      "Só mais uma?"
+      "Só mais uma?",
+      "Baixe na App Store"
     ]
   },
   "fr": {
@@ -181,7 +185,8 @@ const languages = {
       "Miroir",
       "Retourné",
       "Les buts ordinaires comptent aussi.",
-      "Encore un match ?"
+      "Encore un match ?",
+      "Télécharger dans l’App Store"
     ]
   },
   "de": {
@@ -218,7 +223,8 @@ const languages = {
       "Spiegel",
       "Fallrückzieher",
       "Normale Tore zählen auch.",
-      "Noch ein Spiel?"
+      "Noch ein Spiel?",
+      "Im App Store laden"
     ]
   },
   "it": {
@@ -255,7 +261,8 @@ const languages = {
       "Specchio",
       "Rovesciata",
       "Valgono anche i gol normali.",
-      "Un’altra?"
+      "Un’altra?",
+      "Scarica su App Store"
     ]
   },
   "ja": {
@@ -292,7 +299,8 @@ const languages = {
       "ミラー",
       "オーバーヘッド",
       "普通のゴールも１点。",
-      "あと１試合？"
+      "あと１試合？",
+      "App Storeでダウンロード"
     ]
   },
   "ko": {
@@ -329,7 +337,8 @@ const languages = {
       "미러",
       "오버헤드킥",
       "평범한 골도 인정!",
-      "한 판 더?"
+      "한 판 더?",
+      "App Store에서 다운로드"
     ]
   },
   "ar": {
@@ -366,7 +375,8 @@ const languages = {
       "مرآة",
       "مقصّية",
       "حتى الأهداف العادية تُحسب.",
-      "مباراة أخرى؟"
+      "مباراة أخرى؟",
+      "نزّل اللعبة من App Store"
     ]
   }
 };

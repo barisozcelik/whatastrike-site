@@ -8,7 +8,7 @@
 <title>What a Strike! — Arcade Football</title>
 <link rel="icon" href="icon.jpg">
 <link rel="preload" as="font" type="font/ttf" href="fonts/BarlowCondensed-BlackItalic.ttf" crossorigin>
-<link rel="stylesheet" href="site.css?v=3">
+<link rel="stylesheet" href="site.css?v=4">
 <body>
 <header><div class="wrap top">
 <a class="logo display" href="#home" dir="ltr"><img width="44" height="44" src="icon.jpg" alt=""><span data-t="0"></span></a>
@@ -16,6 +16,9 @@
 <label class="lang"><svg width="19" height="19" viewBox="0 0 20 20" stroke="currentColor" fill="none" stroke-width="1.5" aria-hidden="true"><circle cx="10" cy="10" r="8.5"/><ellipse cx="10" cy="10" rx="4" ry="8.5"/><path d="M1 10h18"/></svg><span id="code"></span><span>⌄</span><select id="language" aria-label="Language"></select></label>
 <button id="menu" aria-label="Menu" aria-expanded="false">☰</button></div></header>
 <main id="home">
+<a class="store-banner" href="https://apps.apple.com/app/id6847188646">
+<span aria-hidden="true">↓</span><span data-t="32">Download on the App Store</span>
+</a>
 <section class="hero">
 <div class="art"></div><div class="dots"></div>
 <div class="wrap intro">
@@ -24,11 +27,6 @@
 <p data-t="7"></p>
 <div class="play-actions">
 <a class="cta" href="https://apps.apple.com/app/id6847188646" dir="ltr"><span aria-hidden="true">↓</span> App Store</a>
-<script>
-if (location.pathname === "/" && !location.hash && !new URLSearchParams(location.search).has("lang")) {
-  location.replace(document.querySelector("a.cta").href)
-}
-</script>
 <a href="#play" class="cta" id="watch"><span class="triangle"></span><span data-t="8"></span><small>0:28</small></a>
 </div>
 </div>
@@ -56,5 +54,5 @@ if (location.pathname === "/" && !location.hash && !new URLSearchParams(location
 <div class="downloads"><a id="presskit" href="/press/" data-t="5"></a><a id="clip" download data-t="8"></a><a href="duel.jpg" download data-t="22"></a><a href="icon.jpg" download data-t="23"></a><a href="mailto:press@whatastrike.com" dir="ltr">press@whatastrike.com</a></div>
 </section></main>
 <footer class="wrap"><div id="links"></div><span>© What a Strike! / Süper Vole</span><a href="#home" class="display" data-t="0"></a></footer>
-<script src="copy.js?v=5"></script><script src="guide.js"></script><script src="help.js"></script><script src="site.js?v=3"></script>
+<script src="copy.js?v=6"></script><script src="guide.js"></script><script src="help.js"></script><script src="site.js?v=3"></script>
 </body></html>

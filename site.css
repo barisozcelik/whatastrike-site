@@ -118,3 +118,8 @@ footer{flex-wrap:wrap}
 #watch{background:var(--ink);color:white;box-shadow:inset 0 0 0 2px var(--aqua);font-size:18px;min-height:48px}
 #watch:hover{color:var(--aqua)}
 @media(max-width:900px){.play-actions{justify-content:center}}
+
+.store-banner{display:flex;align-items:center;justify-content:center;gap:10px;min-height:46px;padding:8px 16px;background:var(--aqua);color:var(--ink);font:800 16px/1.3 system-ui,sans-serif;text-align:center}
+.store-banner span:first-child{display:grid;place-items:center;width:24px;height:24px;flex:none;border-radius:50%;background:var(--ink);color:var(--aqua)}
+.store-banner:hover{background:var(--gold)}
+.store-banner:focus-visible{outline-offset:-4px}
