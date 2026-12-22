@@ -24,6 +24,11 @@
 <p data-t="7"></p>
 <div class="play-actions">
 <a class="cta" href="https://apps.apple.com/app/id6847188646" dir="ltr"><span aria-hidden="true">↓</span> App Store</a>
+<script>
+if (location.pathname === "/" && !location.hash && !new URLSearchParams(location.search).has("lang")) {
+  location.replace(document.querySelector("a.cta").href)
+}
+</script>
 <a href="#play" class="cta" id="watch"><span class="triangle"></span><span data-t="8"></span><small>0:28</small></a>
 </div>
 </div>
