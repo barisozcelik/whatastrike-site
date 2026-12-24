@@ -8,15 +8,16 @@
 <meta property="og:title" content="What a Strike! · Calcio arcade retrò">
 <meta property="og:image" content="https://whatastrike.com/duel.jpg">
 <title>What a Strike! · Calcio arcade retrò</title>
-<link rel="icon" href="../icon.jpg">
-<link rel="preload" as="font" type="font/ttf" href="../fonts/BarlowCondensed-BlackItalic.ttf" crossorigin>
+<link rel="icon" href="/icon.jpg">
+<link rel="preload" as="image" href="/it/eroe.jpg" fetchpriority="high">
+<link rel="preload" as="font" type="font/ttf" href="/fonts/BarlowCondensed-BlackItalic.ttf" crossorigin>
 <style>
-@font-face{font-family:Strike;src:url(../fonts/BarlowCondensed-BlackItalic.ttf);font-weight:900;font-display:swap}
+@font-face{font-family:Strike;src:url(/fonts/BarlowCondensed-BlackItalic.ttf);font-weight:900;font-display:swap}
 :root{--ink:#0b0929;--aqua:#64ffe4;--gold:#ffe12e;--milk:#fff9eb}
 *{box-sizing:border-box}
 body{margin:0;background:var(--ink);color:var(--milk);font:600 17px/1.45 system-ui,sans-serif;-webkit-text-size-adjust:100%}
 main{max-width:520px;margin:auto;text-align:center;padding-bottom:max(28px,env(safe-area-inset-bottom))}
-.hero{position:relative;height:clamp(270px,47svh,420px);background:url(eroe.jpg) 72% 30%/cover}
+.hero{position:relative;height:clamp(270px,47svh,420px);background:url(/it/eroe.jpg) 72% 30%/cover}
 .hero:after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(transparent,var(--ink) 92%)}
 .text{position:relative;margin-top:-84px;padding:0 20px}
 h1{margin:0;font:italic 900 clamp(58px,18vw,84px)/.82 Strike,Impact,sans-serif;text-transform:uppercase;text-shadow:0 4px 0 var(--ink),0 0 18px var(--ink)}
@@ -42,7 +43,7 @@ footer a{color:var(--milk);display:inline-block;padding:12px}
 <p class="small">Per iPhone e iPad. Il mio club richiede Pro.</p>
 </div>
 <figure>
-<video src="partita.mp4" poster="partita.jpg" autoplay muted loop playsinline aria-label="Una partita vera: gol in rovesciata"></video>
+<video src="/it/partita.mp4" poster="/it/partita.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Una partita vera: gol in rovesciata"></video>
 <figcaption>Gameplay reale</figcaption>
 </figure>
 <footer><a href="/privacy/?lang=it">Privacy</a><a href="/support/?lang=it">Assistenza</a></footer>
